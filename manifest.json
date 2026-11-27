@@ -1,0 +1,265 @@
+[
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-1024x1024.png",
+    "sha256": "5821ca5b4b61a6f7d68f234fcf423725da8bfda26b2c7e10c6406efb831704bb",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-128x128.png",
+    "sha256": "a666cc8b21e9e6184ee8b0f40d631907929f525d259bb665f3015adfc5361892",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-16x16.png",
+    "sha256": "49d23ca88d86e48cc7fe5b999eff31f73fb36158bf05c65e511a0313d5009280",
+    "width": 16,
+    "height": 16,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-180x180.png",
+    "sha256": "cac9563e7735f6dcd240e0f6ac6b13552d0a0536bd12e0c892fba7de0fbef2c7",
+    "width": 180,
+    "height": 180,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-192x192.png",
+    "sha256": "ae0e1d6fbb648875acc81351acbfbf59edf8e38106d9a4594fac3cbdd8838616",
+    "width": 192,
+    "height": 192,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-256x256.png",
+    "sha256": "614faf470602b757904825637c6f1b0a615e97de5eb5e55a814217af60123efa",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-32x32.png",
+    "sha256": "89b171467d0026329cadc0bb0c5d34453a43531a599938abfa086311d77a7aa6",
+    "width": 32,
+    "height": 32,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-48x48.png",
+    "sha256": "c46192e5e0b6b384f4a783366ce2959ec5c182f7195a46a9cdbc06baf3a6fc09",
+    "width": 48,
+    "height": 48,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-512x512.png",
+    "sha256": "a5bb15c26c65943bc2e80b46f4896f43f0aab3bca4793f1c2ceab997f98bf3bd",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon-64x64.png",
+    "sha256": "a208d99a87885c2d66247f41cecbf63dae3d56387d950560064678fb32e40ac5",
+    "width": 64,
+    "height": 64,
+    "transparent": true
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon.ico",
+    "sha256": "cecb74c5fec0f4af19b3625e0e430a8dff928d45f5597b5a1364c494ce0d449e"
+  },
+  {
+    "file": "favicons/cult-of-the-lamb-tools-favicon.png",
+    "sha256": "5bb0ed64985143251ab20c67e99f367d5d512c7ea5781d99673f6e839d5928a2",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true
+  },
+  {
+    "file": "icons/coding-lamb/cult-of-the-lamb-tools-coding-lamb-1024x1024.png",
+    "sha256": "d8298d3a98f7cf448b0eac68da05ede6b540e7062c4fbc7e9a1dcd02ee551ebb",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "icons/coding-lamb/cult-of-the-lamb-tools-coding-lamb-128x128.png",
+    "sha256": "2e9bf7645792798784e43cbc4749a1cf4760220e5af55cd7fe1235943139d50b",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "file": "icons/coding-lamb/cult-of-the-lamb-tools-coding-lamb-256x256.png",
+    "sha256": "b5bceec2199ca04a313eca4378a19fcdaf6c92a0404a97257b038e2df28ba5e4",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "file": "icons/coding-lamb/cult-of-the-lamb-tools-coding-lamb-512x512.png",
+    "sha256": "b1fc783074077c8a3988d1e377f256efb2a7d5621bca0bb7658186c4568feb65",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "file": "icons/coding-lamb/cult-of-the-lamb-tools-coding-lamb-64x64.png",
+    "sha256": "3a4a9341ae15de42f4e81b52e703d54d85eb927c727403c006bb8c52f8c7e76d",
+    "width": 64,
+    "height": 64,
+    "transparent": true
+  },
+  {
+    "file": "icons/coding-lamb/cult-of-the-lamb-tools-coding-lamb.png",
+    "sha256": "15aceaec19d4614bca63b918e1a0f927b808677a23103dfcac7f7da84e2fba24",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true
+  },
+  {
+    "file": "icons/community-emblem/cult-of-the-lamb-tools-community-emblem-1024x1024.png",
+    "sha256": "4c5552310805442510a701a76c820655ce1fd9c260bb6fd78514015be7f52528",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "icons/community-emblem/cult-of-the-lamb-tools-community-emblem-128x128.png",
+    "sha256": "f588a7eb1a601cd5a61e41145667c11ff0bdd2c0ca92e94558c50e95b8b0a5e6",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "file": "icons/community-emblem/cult-of-the-lamb-tools-community-emblem-256x256.png",
+    "sha256": "5092d48039d1100267565b20337bab06c4407377b8c25e6d869055f188986d25",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "file": "icons/community-emblem/cult-of-the-lamb-tools-community-emblem-512x512.png",
+    "sha256": "b835dca747edb86db164f7316bf79d3384bb510b918a84db8e970022a8e6d72f",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "file": "icons/community-emblem/cult-of-the-lamb-tools-community-emblem-64x64.png",
+    "sha256": "bd283ad2eb87e50c0561922cf38be2569d4e3f9dee683d1728dec310adf9399f",
+    "width": 64,
+    "height": 64,
+    "transparent": true
+  },
+  {
+    "file": "icons/community-emblem/cult-of-the-lamb-tools-community-emblem.png",
+    "sha256": "e2ce159f06e139d6ab145bcb67abc8848a4ce6ca9c13f53cd18b5210bcc730b3",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true
+  },
+  {
+    "file": "icons/wrench-lamb/cult-of-the-lamb-tools-wrench-lamb-1024x1024.png",
+    "sha256": "9cd6d95d1138799206b3bb6a6f3c3b097b85ef6c73a5d375b92ab6b109f0e285",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "icons/wrench-lamb/cult-of-the-lamb-tools-wrench-lamb-128x128.png",
+    "sha256": "c01916865a8c16cee1b1af4d8a361ef086b4103a10fa183fa812eee2dd382d75",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "file": "icons/wrench-lamb/cult-of-the-lamb-tools-wrench-lamb-256x256.png",
+    "sha256": "a86483bad4bb79e2332655aa827f7a5ea63dc226c673414f6101eecaa8ab73b0",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "file": "icons/wrench-lamb/cult-of-the-lamb-tools-wrench-lamb-512x512.png",
+    "sha256": "784f9962e4620fd7a8b286b52829ae205f30e0ec146cf18b80a5b910524e7b3e",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "file": "icons/wrench-lamb/cult-of-the-lamb-tools-wrench-lamb-64x64.png",
+    "sha256": "100a8047f4854222a417fefed8a82322ced80242258ac8a4482989a0a2d53261",
+    "width": 64,
+    "height": 64,
+    "transparent": true
+  },
+  {
+    "file": "icons/wrench-lamb/cult-of-the-lamb-tools-wrench-lamb.png",
+    "sha256": "3962f4e21297a61db7a8940990ee168e92f2ef1a8cf470eabd0a8c1bd064373a",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-dark-background/cult-of-the-lamb-tools-logo-horizontal-for-dark-background.png",
+    "sha256": "f650181eb116f005eec6b0933d87c2dfee5f8cb85381d53d970715f1105cdcd0",
+    "width": 2172,
+    "height": 724,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-dark-background/cult-of-the-lamb-tools-logo-monochrome-for-dark-background.png",
+    "sha256": "3f3b8dbb9603a3e5bacfd293f3dffe64bcac99bf10be68678e0c391eec023d22",
+    "width": 1536,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-dark-background/cult-of-the-lamb-tools-logo-primary-for-dark-background.png",
+    "sha256": "5eb001efa5fc21ed10e3972567d3b99bfc1ecd7247752750873aca40a0c2242c",
+    "width": 1536,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-dark-background/cult-of-the-lamb-tools-logo-stacked-for-dark-background.png",
+    "sha256": "5c05565e8c45129255c9a2705eb0a8279d6ef5c2fb6dd8a6e02022119e2bb969",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-light-background/cult-of-the-lamb-tools-logo-horizontal-for-light-background.png",
+    "sha256": "dd559de2bfe83c48b679c406cc948a60472e366c82fb12cad4a9d9b6f01f6fbd",
+    "width": 2172,
+    "height": 724,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-light-background/cult-of-the-lamb-tools-logo-monochrome-for-light-background.png",
+    "sha256": "26edb1a651230285f07a8217bb0f844f80ec716c5a872a541f39c77c6314eab2",
+    "width": 1536,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-light-background/cult-of-the-lamb-tools-logo-primary-for-light-background.png",
+    "sha256": "cf49012052775cecbfb485d4ec52595e4eed1c1e4ef4bec71bee42d7397e4738",
+    "width": 1536,
+    "height": 1024,
+    "transparent": true
+  },
+  {
+    "file": "logos/for-light-background/cult-of-the-lamb-tools-logo-stacked-for-light-background.png",
+    "sha256": "03c872989c71921bd5cd81a970e0bc0ca86cf1602e7618374eda6cd6b7976747",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true
+  }
+]
